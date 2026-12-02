@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T10:25:13Z",
-  "today": "2026-12-01",
+  "generated_at": "2026-12-02T10:25:05Z",
+  "today": "2026-12-02",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -86,10 +86,24 @@
         "source": "Bravo",
         "premiered": "2008-03-04",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/639/1598898.jpg",
-        "episode_count": 305
+        "episode_count": 306
       },
       "variants": [],
       "next": {
+        "kind": "episode",
+        "id": "3824025",
+        "season": 16,
+        "code": "S16E13",
+        "name": "Good Vibes Only",
+        "count": 1,
+        "date": "2026-12-08",
+        "time": "19:00",
+        "datetime": "2026-12-08T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3824025/the-real-housewives-of-new-york-city-16x13-good-vibes-only",
+        "variant": null
+      },
+      "last": {
         "kind": "episode",
         "id": "3804147",
         "season": 16,
@@ -103,35 +117,7 @@
         "url": "https://www.tvmaze.com/episodes/3804147/the-real-housewives-of-new-york-city-16x12-echoes-of-the-past",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3799915",
-        "season": 16,
-        "code": "S16E11",
-        "name": "Peeling back the Layers",
-        "count": 1,
-        "date": "2026-11-17",
-        "time": "19:00",
-        "datetime": "2026-11-17T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3799915/the-real-housewives-of-new-york-city-16x11-peeling-back-the-layers",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3804147",
-          "season": 16,
-          "code": "S16E12",
-          "name": "Echoes of the Past",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": "19:00",
-          "datetime": "2026-12-01T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3804147/the-real-housewives-of-new-york-city-16x12-echoes-of-the-past",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3824025",
@@ -159,21 +145,35 @@
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-tba",
           "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3842400",
+          "season": 16,
+          "code": "S16E15",
+          "name": "TBA",
+          "count": 1,
+          "date": "2026-12-22",
+          "time": "19:00",
+          "datetime": "2026-12-22T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-tba",
+          "variant": null
         }
       ],
       "recent": [
         {
           "kind": "episode",
-          "id": "3799915",
+          "id": "3804147",
           "season": 16,
-          "code": "S16E11",
-          "name": "Peeling back the Layers",
+          "code": "S16E12",
+          "name": "Echoes of the Past",
           "count": 1,
-          "date": "2026-11-17",
+          "date": "2026-12-01",
           "time": "19:00",
-          "datetime": "2026-11-17T19:00:00-06:00",
+          "datetime": "2026-12-01T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3799915/the-real-housewives-of-new-york-city-16x11-peeling-back-the-layers",
+          "url": "https://www.tvmaze.com/episodes/3804147/the-real-housewives-of-new-york-city-16x12-echoes-of-the-past",
           "variant": null
         }
       ]
@@ -1283,17 +1283,17 @@
           "source": "Netflix"
         },
         {
-          "id": 89143,
-          "name": "Is It Cake? Valentines",
-          "url": "https://www.tvmaze.com/shows/89143/is-it-cake-valentines",
-          "status": "To Be Determined",
-          "source": "Netflix"
-        },
-        {
           "id": 80440,
           "name": "Is It Cake? Holiday",
           "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
           "status": "Running",
+          "source": "Netflix"
+        },
+        {
+          "id": 89143,
+          "name": "Is It Cake? Valentines",
+          "url": "https://www.tvmaze.com/shows/89143/is-it-cake-valentines",
+          "status": "To Be Determined",
           "source": "Netflix"
         }
       ],
@@ -1851,6 +1851,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3814157",
+        "season": 2,
+        "code": "S02E10",
+        "name": "Welkome Back",
+        "count": 1,
+        "date": "2026-12-08",
+        "time": "19:00",
+        "datetime": "2026-12-08T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3814157/best-medicine-2x10-welkome-back",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3802883",
         "season": 2,
         "code": "S02E09",
@@ -1863,35 +1877,7 @@
         "url": "https://www.tvmaze.com/episodes/3802883/best-medicine-2x09-the-song-good-bye",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3791803",
-        "season": 2,
-        "code": "S02E08",
-        "name": "Back to the Suture",
-        "count": 1,
-        "date": "2026-11-17",
-        "time": "19:00",
-        "datetime": "2026-11-17T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3791803/best-medicine-2x08-back-to-the-suture",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3802883",
-          "season": 2,
-          "code": "S02E09",
-          "name": "The Song Good-Bye",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": "19:00",
-          "datetime": "2026-12-01T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3802883/best-medicine-2x09-the-song-good-bye",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3814157",
@@ -1966,16 +1952,16 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3791803",
+          "id": "3802883",
           "season": 2,
-          "code": "S02E08",
-          "name": "Back to the Suture",
+          "code": "S02E09",
+          "name": "The Song Good-Bye",
           "count": 1,
-          "date": "2026-11-17",
+          "date": "2026-12-01",
           "time": "19:00",
-          "datetime": "2026-11-17T19:00:00-06:00",
+          "datetime": "2026-12-01T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3791803/best-medicine-2x08-back-to-the-suture",
+          "url": "https://www.tvmaze.com/episodes/3802883/best-medicine-2x09-the-song-good-bye",
           "variant": null
         }
       ]
@@ -2608,6 +2594,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3796459",
+        "season": 1,
+        "code": "S01E08",
+        "name": "Can Your Mom Do That?",
+        "count": 1,
+        "date": "2026-12-08",
+        "time": "21:00",
+        "datetime": "2026-12-08T21:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-can-your-mom-do-that",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3796458",
         "season": 1,
         "code": "S01E07",
@@ -2620,47 +2620,19 @@
         "url": "https://www.tvmaze.com/episodes/3796458/the-golden-life-1x07-lets-blow-this-sht-up",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3796457",
-        "season": 1,
-        "code": "S01E06",
-        "name": "She Lost Her Sugar on Me",
-        "count": 1,
-        "date": "2026-11-24",
-        "time": "21:00",
-        "datetime": "2026-11-24T21:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3796457/the-golden-life-1x06-she-lost-her-sugar-on-me",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3796458",
-          "season": 1,
-          "code": "S01E07",
-          "name": "Let's Blow This Sh*t Up!",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": "21:00",
-          "datetime": "2026-12-01T21:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796458/the-golden-life-1x07-lets-blow-this-sht-up",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3796459",
           "season": 1,
           "code": "S01E08",
-          "name": "Episode 8",
+          "name": "Can Your Mom Do That?",
           "count": 1,
           "date": "2026-12-08",
           "time": "21:00",
           "datetime": "2026-12-08T21:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-episode-8",
+          "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-can-your-mom-do-that",
           "variant": null
         },
         {
@@ -2668,13 +2640,13 @@
           "id": "3838319",
           "season": 1,
           "code": "S01E09",
-          "name": "Episode 9",
+          "name": "Grab the Mic",
           "count": 1,
           "date": "2026-12-15",
           "time": "21:00",
           "datetime": "2026-12-15T21:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3838319/the-golden-life-1x09-episode-9",
+          "url": "https://www.tvmaze.com/episodes/3838319/the-golden-life-1x09-grab-the-mic",
           "variant": null
         },
         {
@@ -2695,20 +2667,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3796456",
-          "season": 1,
-          "code": "S01E05",
-          "name": "Cesspool",
-          "count": 1,
-          "date": "2026-11-17",
-          "time": "21:00",
-          "datetime": "2026-11-17T21:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796456/the-golden-life-1x05-cesspool",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3796457",
           "season": 1,
           "code": "S01E06",
@@ -2719,6 +2677,20 @@
           "datetime": "2026-11-24T21:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3796457/the-golden-life-1x06-she-lost-her-sugar-on-me",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3796458",
+          "season": 1,
+          "code": "S01E07",
+          "name": "Let's Blow This Sh*t Up!",
+          "count": 1,
+          "date": "2026-12-01",
+          "time": "21:00",
+          "datetime": "2026-12-01T21:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3796458/the-golden-life-1x07-lets-blow-this-sht-up",
           "variant": null
         }
       ]
@@ -2732,21 +2704,22 @@
       "platform": "Hulu",
       "platform_source": "override",
       "on_our_platforms": true,
-      "phase": "this_week",
+      "phase": "between_seasons",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
         "id": 63873,
         "name": "Phony",
         "url": "https://www.tvmaze.com/shows/63873/phony",
-        "status": "Running",
+        "status": "To Be Determined",
         "source": "Hulu",
         "premiered": "2026-10-20",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/646/1617071.jpg",
         "episode_count": 8
       },
       "variants": [],
-      "next": {
+      "next": null,
+      "last": {
         "kind": "episode",
         "id": "3793146",
         "season": 1,
@@ -2760,51 +2733,8 @@
         "url": "https://www.tvmaze.com/episodes/3793146/phony-1x08-youve-got-a-good-life",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3793145",
-        "season": 1,
-        "code": "S01E07",
-        "name": "What Comes Up?",
-        "count": 1,
-        "date": "2026-11-24",
-        "time": null,
-        "datetime": null,
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3793145/phony-1x07-what-comes-up",
-        "variant": null
-      },
-      "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3793146",
-          "season": 1,
-          "code": "S01E08",
-          "name": "You've Got a Good Life",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3793146/phony-1x08-youve-got-a-good-life",
-          "variant": null
-        }
-      ],
+      "upcoming": [],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3793144",
-          "season": 1,
-          "code": "S01E06",
-          "name": "I'm Right Here",
-          "count": 1,
-          "date": "2026-11-17",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3793144/phony-1x06-im-right-here",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3793145",
@@ -2817,6 +2747,20 @@
           "datetime": null,
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3793145/phony-1x07-what-comes-up",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3793146",
+          "season": 1,
+          "code": "S01E08",
+          "name": "You've Got a Good Life",
+          "count": 1,
+          "date": "2026-12-01",
+          "time": null,
+          "datetime": null,
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3793146/phony-1x08-youve-got-a-good-life",
           "variant": null
         }
       ]
