@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T10:25:43Z",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04T10:18:59Z",
+  "today": "2026-12-04",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -291,13 +291,13 @@
           "id": "3825326",
           "season": 7,
           "code": "S07E14",
-          "name": "TBA",
+          "name": "Roast Redux",
           "count": 1,
           "date": "2026-12-16",
           "time": "19:00",
           "datetime": "2026-12-16T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-tba",
+          "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
           "variant": null
         },
         {
@@ -908,7 +908,7 @@
       "platform": "Paramount+",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "between_seasons",
+      "phase": "upcoming",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
@@ -919,10 +919,23 @@
         "source": "MTV",
         "premiered": "2009-02-02",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517980.jpg",
-        "episode_count": 254
+        "episode_count": 255
       },
       "variants": [],
-      "next": null,
+      "next": {
+        "kind": "episode",
+        "id": "3844131",
+        "season": 19,
+        "code": "S19E01",
+        "name": "TBA",
+        "count": 1,
+        "date": "2027-01-08",
+        "time": "19:00",
+        "datetime": "2027-01-08T19:00:00-06:00",
+        "premiere": true,
+        "url": "https://www.tvmaze.com/episodes/3844131/rupauls-drag-race-19x01-tba",
+        "variant": null
+      },
       "last": {
         "kind": "episode",
         "id": "3485605",
@@ -937,7 +950,22 @@
         "url": "https://www.tvmaze.com/episodes/3485605/rupauls-drag-race-18x16-grand-finale",
         "variant": null
       },
-      "upcoming": [],
+      "upcoming": [
+        {
+          "kind": "episode",
+          "id": "3844131",
+          "season": 19,
+          "code": "S19E01",
+          "name": "TBA",
+          "count": 1,
+          "date": "2027-01-08",
+          "time": "19:00",
+          "datetime": "2027-01-08T19:00:00-06:00",
+          "premiere": true,
+          "url": "https://www.tvmaze.com/episodes/3844131/rupauls-drag-race-19x01-tba",
+          "variant": null
+        }
+      ],
       "recent": []
     },
     {
@@ -1161,36 +1189,7 @@
           "variant": null
         }
       ],
-      "recent": [
-        {
-          "kind": "episode",
-          "id": "3772252",
-          "season": 5,
-          "code": "S05E11",
-          "name": "I'm Fighting Till the End",
-          "count": 1,
-          "date": "2026-11-19",
-          "time": "19:00",
-          "datetime": "2026-11-19T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3772252/the-traitors-5x11-im-fighting-till-the-end",
-          "variant": null
-        },
-        {
-          "kind": "episode",
-          "id": "3772253",
-          "season": 5,
-          "code": "S05E12",
-          "name": "Who Do You Truly Trust?",
-          "count": 1,
-          "date": "2026-11-19",
-          "time": "20:00",
-          "datetime": "2026-11-19T20:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3772253/the-traitors-5x12-who-do-you-truly-trust",
-          "variant": null
-        }
-      ]
+      "recent": []
     },
     {
       "title": "Next Gen NYC",
@@ -1276,17 +1275,17 @@
       },
       "variants": [
         {
-          "id": 87502,
-          "name": "Is It Cake? Halloween",
-          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
-          "status": "To Be Determined",
-          "source": "Netflix"
-        },
-        {
           "id": 80440,
           "name": "Is It Cake? Holiday",
           "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
           "status": "Running",
+          "source": "Netflix"
+        },
+        {
+          "id": 87502,
+          "name": "Is It Cake? Halloween",
+          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
+          "status": "To Be Determined",
           "source": "Netflix"
         },
         {
