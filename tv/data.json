@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T10:18:01Z",
-  "today": "2026-12-05",
+  "generated_at": "2026-12-06T10:18:01Z",
+  "today": "2026-12-06",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -527,13 +527,13 @@
           "id": "3796397",
           "season": 51,
           "code": "S51E13",
-          "name": "Season 51 Finale",
+          "name": "Heavy is the Head that Wears the Crown",
           "count": 1,
           "date": "2026-12-16",
           "time": "19:00",
           "datetime": "2026-12-16T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796397/survivor-51x13-season-51-finale",
+          "url": "https://www.tvmaze.com/episodes/3796397/survivor-51x13-heavy-is-the-head-that-wears-the-crown",
           "variant": null
         },
         {
