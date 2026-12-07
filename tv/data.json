@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T10:18:01Z",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T10:19:13Z",
+  "today": "2026-12-07",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -527,7 +527,7 @@
           "id": "3796397",
           "season": 51,
           "code": "S51E13",
-          "name": "Heavy is the Head that Wears the Crown",
+          "name": "Heavy Is the Head that Wears the Crown",
           "count": 1,
           "date": "2026-12-16",
           "time": "19:00",
@@ -918,7 +918,7 @@
         "status": "Running",
         "source": "MTV",
         "premiered": "2009-02-02",
-        "image": "https://static.tvmaze.com/uploads/images/medium_portrait/607/1517980.jpg",
+        "image": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639904.jpg",
         "episode_count": 255
       },
       "variants": [],
@@ -1275,6 +1275,13 @@
       },
       "variants": [
         {
+          "id": 87502,
+          "name": "Is It Cake? Halloween",
+          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
+          "status": "To Be Determined",
+          "source": "Netflix"
+        },
+        {
           "id": 80440,
           "name": "Is It Cake? Holiday",
           "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
@@ -1285,13 +1292,6 @@
           "id": 89143,
           "name": "Is It Cake? Valentines",
           "url": "https://www.tvmaze.com/shows/89143/is-it-cake-valentines",
-          "status": "To Be Determined",
-          "source": "Netflix"
-        },
-        {
-          "id": 87502,
-          "name": "Is It Cake? Halloween",
-          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
           "status": "To Be Determined",
           "source": "Netflix"
         }
