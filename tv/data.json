@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T10:19:00Z",
-  "today": "2026-12-08",
+  "generated_at": "2026-12-09T10:22:34Z",
+  "today": "2026-12-09",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -91,6 +91,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3837826",
+        "season": 16,
+        "code": "S16E14",
+        "name": "TBA",
+        "count": 1,
+        "date": "2026-12-15",
+        "time": "19:00",
+        "datetime": "2026-12-15T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-tba",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3824025",
         "season": 16,
         "code": "S16E13",
@@ -103,35 +117,7 @@
         "url": "https://www.tvmaze.com/episodes/3824025/the-real-housewives-of-new-york-city-16x13-good-vibes-only",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3804147",
-        "season": 16,
-        "code": "S16E12",
-        "name": "Echoes of the Past",
-        "count": 1,
-        "date": "2026-12-01",
-        "time": "19:00",
-        "datetime": "2026-12-01T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3804147/the-real-housewives-of-new-york-city-16x12-echoes-of-the-past",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3824025",
-          "season": 16,
-          "code": "S16E13",
-          "name": "Good Vibes Only",
-          "count": 1,
-          "date": "2026-12-08",
-          "time": "19:00",
-          "datetime": "2026-12-08T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3824025/the-real-housewives-of-new-york-city-16x13-good-vibes-only",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3837826",
@@ -216,6 +202,20 @@
           "datetime": "2026-12-01T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3804147/the-real-housewives-of-new-york-city-16x12-echoes-of-the-past",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3824025",
+          "season": 16,
+          "code": "S16E13",
+          "name": "Good Vibes Only",
+          "count": 1,
+          "date": "2026-12-08",
+          "time": "19:00",
+          "datetime": "2026-12-08T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3824025/the-real-housewives-of-new-york-city-16x13-good-vibes-only",
           "variant": null
         }
       ]
@@ -1282,17 +1282,17 @@
           "source": "Netflix"
         },
         {
-          "id": 89143,
-          "name": "Is It Cake? Valentines",
-          "url": "https://www.tvmaze.com/shows/89143/is-it-cake-valentines",
-          "status": "To Be Determined",
-          "source": "Netflix"
-        },
-        {
           "id": 80440,
           "name": "Is It Cake? Holiday",
           "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
           "status": "Running",
+          "source": "Netflix"
+        },
+        {
+          "id": 89143,
+          "name": "Is It Cake? Valentines",
+          "url": "https://www.tvmaze.com/shows/89143/is-it-cake-valentines",
+          "status": "To Be Determined",
           "source": "Netflix"
         }
       ],
@@ -1339,61 +1339,33 @@
       "variants": [],
       "next": {
         "kind": "episode",
-        "id": "3714462",
+        "id": "3714464",
         "season": 6,
-        "code": "S06E01",
-        "name": "The Changing of the Guard",
+        "code": "S06E03",
+        "name": "The Hothouse Flower",
         "count": 1,
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "time": null,
         "datetime": null,
-        "premiere": true,
-        "url": "https://www.tvmaze.com/episodes/3714462/only-murders-in-the-building-6x01-the-changing-of-the-guard",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3714464/only-murders-in-the-building-6x03-the-hothouse-flower",
         "variant": null
       },
       "last": {
         "kind": "episode",
-        "id": "3311578",
-        "season": 5,
-        "code": "S05E10",
-        "name": "The House Always...",
+        "id": "3714463",
+        "season": 6,
+        "code": "S06E02",
+        "name": "The Girls with the Curls",
         "count": 1,
-        "date": "2025-10-28",
+        "date": "2026-12-08",
         "time": null,
         "datetime": null,
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3311578/only-murders-in-the-building-5x10-the-house-always",
+        "url": "https://www.tvmaze.com/episodes/3714463/only-murders-in-the-building-6x02-the-girls-with-the-curls",
         "variant": null
       },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3714462",
-          "season": 6,
-          "code": "S06E01",
-          "name": "The Changing of the Guard",
-          "count": 1,
-          "date": "2026-12-08",
-          "time": null,
-          "datetime": null,
-          "premiere": true,
-          "url": "https://www.tvmaze.com/episodes/3714462/only-murders-in-the-building-6x01-the-changing-of-the-guard",
-          "variant": null
-        },
-        {
-          "kind": "episode",
-          "id": "3714463",
-          "season": 6,
-          "code": "S06E02",
-          "name": "The Girl with the Curls",
-          "count": 1,
-          "date": "2026-12-08",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3714463/only-murders-in-the-building-6x02-the-girl-with-the-curls",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3714464",
@@ -1507,7 +1479,36 @@
           "variant": null
         }
       ],
-      "recent": []
+      "recent": [
+        {
+          "kind": "episode",
+          "id": "3714462",
+          "season": 6,
+          "code": "S06E01",
+          "name": "The Changing of the Guard",
+          "count": 1,
+          "date": "2026-12-08",
+          "time": null,
+          "datetime": null,
+          "premiere": true,
+          "url": "https://www.tvmaze.com/episodes/3714462/only-murders-in-the-building-6x01-the-changing-of-the-guard",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3714463",
+          "season": 6,
+          "code": "S06E02",
+          "name": "The Girls with the Curls",
+          "count": 1,
+          "date": "2026-12-08",
+          "time": null,
+          "datetime": null,
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3714463/only-murders-in-the-building-6x02-the-girls-with-the-curls",
+          "variant": null
+        }
+      ]
     },
     {
       "title": "House of Villains",
@@ -1820,7 +1821,7 @@
       "platform": "Hulu",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "this_week",
+      "phase": "upcoming",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
@@ -1836,6 +1837,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3814158",
+        "season": 2,
+        "code": "S02E11",
+        "name": "Stop, Drop and Lobster Roll",
+        "count": 1,
+        "date": "2027-01-05",
+        "time": "19:00",
+        "datetime": "2027-01-05T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3814158/best-medicine-2x11-stop-drop-and-lobster-roll",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3814157",
         "season": 2,
         "code": "S02E10",
@@ -1848,35 +1863,7 @@
         "url": "https://www.tvmaze.com/episodes/3814157/best-medicine-2x10-welkome-back",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3802883",
-        "season": 2,
-        "code": "S02E09",
-        "name": "The Song Good-Bye",
-        "count": 1,
-        "date": "2026-12-01",
-        "time": "19:00",
-        "datetime": "2026-12-01T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3802883/best-medicine-2x09-the-song-good-bye",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3814157",
-          "season": 2,
-          "code": "S02E10",
-          "name": "Welkome Back",
-          "count": 1,
-          "date": "2026-12-08",
-          "time": "19:00",
-          "datetime": "2026-12-08T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3814157/best-medicine-2x10-welkome-back",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3814158",
@@ -1947,6 +1934,20 @@
           "datetime": "2026-12-01T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3802883/best-medicine-2x09-the-song-good-bye",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3814157",
+          "season": 2,
+          "code": "S02E10",
+          "name": "Welkome Back",
+          "count": 1,
+          "date": "2026-12-08",
+          "time": "19:00",
+          "datetime": "2026-12-08T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3814157/best-medicine-2x10-welkome-back",
           "variant": null
         }
       ]
@@ -2580,6 +2581,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3838319",
+        "season": 1,
+        "code": "S01E09",
+        "name": "Grab the Mic",
+        "count": 1,
+        "date": "2026-12-15",
+        "time": "21:00",
+        "datetime": "2026-12-15T21:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3838319/the-golden-life-1x09-grab-the-mic",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3796459",
         "season": 1,
         "code": "S01E08",
@@ -2592,35 +2607,7 @@
         "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-can-your-mom-do-that",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3796458",
-        "season": 1,
-        "code": "S01E07",
-        "name": "Let's Blow This Sh*t Up!",
-        "count": 1,
-        "date": "2026-12-01",
-        "time": "21:00",
-        "datetime": "2026-12-01T21:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3796458/the-golden-life-1x07-lets-blow-this-sht-up",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3796459",
-          "season": 1,
-          "code": "S01E08",
-          "name": "Can Your Mom Do That?",
-          "count": 1,
-          "date": "2026-12-08",
-          "time": "21:00",
-          "datetime": "2026-12-08T21:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-can-your-mom-do-that",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3838319",
@@ -2653,20 +2640,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3796457",
-          "season": 1,
-          "code": "S01E06",
-          "name": "She Lost Her Sugar on Me",
-          "count": 1,
-          "date": "2026-11-24",
-          "time": "21:00",
-          "datetime": "2026-11-24T21:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796457/the-golden-life-1x06-she-lost-her-sugar-on-me",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3796458",
           "season": 1,
           "code": "S01E07",
@@ -2677,6 +2650,20 @@
           "datetime": "2026-12-01T21:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3796458/the-golden-life-1x07-lets-blow-this-sht-up",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3796459",
+          "season": 1,
+          "code": "S01E08",
+          "name": "Can Your Mom Do That?",
+          "count": 1,
+          "date": "2026-12-08",
+          "time": "21:00",
+          "datetime": "2026-12-08T21:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-can-your-mom-do-that",
           "variant": null
         }
       ]
@@ -2721,20 +2708,6 @@
       },
       "upcoming": [],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3793145",
-          "season": 1,
-          "code": "S01E07",
-          "name": "What Comes Up?",
-          "count": 1,
-          "date": "2026-11-24",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3793145/phony-1x07-what-comes-up",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3793146",
