@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T10:22:34Z",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-10T10:22:09Z",
+  "today": "2026-12-10",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -245,6 +245,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3825326",
+        "season": 7,
+        "code": "S07E14",
+        "name": "Roast Redux",
+        "count": 1,
+        "date": "2026-12-16",
+        "time": "19:00",
+        "datetime": "2026-12-16T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3821305",
         "season": 7,
         "code": "S07E13",
@@ -257,35 +271,7 @@
         "url": "https://www.tvmaze.com/episodes/3821305/the-real-housewives-of-salt-lake-city-7x13-hostess-with-the-roastest",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3814149",
-        "season": 7,
-        "code": "S07E12",
-        "name": "Lei Down the Law",
-        "count": 1,
-        "date": "2026-12-02",
-        "time": "19:00",
-        "datetime": "2026-12-02T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3814149/the-real-housewives-of-salt-lake-city-7x12-lei-down-the-law",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3821305",
-          "season": 7,
-          "code": "S07E13",
-          "name": "Hostess with the Roastest",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "19:00",
-          "datetime": "2026-12-09T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3821305/the-real-housewives-of-salt-lake-city-7x13-hostess-with-the-roastest",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3825326",
@@ -318,20 +304,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3805150",
-          "season": 7,
-          "code": "S07E11",
-          "name": "Maui Mystery, Solved",
-          "count": 1,
-          "date": "2026-11-25",
-          "time": "19:00",
-          "datetime": "2026-11-25T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3805150/the-real-housewives-of-salt-lake-city-7x11-maui-mystery-solved",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3814149",
           "season": 7,
           "code": "S07E12",
@@ -342,6 +314,20 @@
           "datetime": "2026-12-02T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3814149/the-real-housewives-of-salt-lake-city-7x12-lei-down-the-law",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3821305",
+          "season": 7,
+          "code": "S07E13",
+          "name": "Hostess with the Roastest",
+          "count": 1,
+          "date": "2026-12-09",
+          "time": "19:00",
+          "datetime": "2026-12-09T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3821305/the-real-housewives-of-salt-lake-city-7x13-hostess-with-the-roastest",
           "variant": null
         }
       ]
@@ -481,6 +467,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3796397",
+        "season": 51,
+        "code": "S51E13",
+        "name": "Heavy Is the Head That Wears the Crown",
+        "count": 1,
+        "date": "2026-12-16",
+        "time": "19:00",
+        "datetime": "2026-12-16T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3796397/survivor-51x13-heavy-is-the-head-that-wears-the-crown",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3796396",
         "season": 51,
         "code": "S51E12",
@@ -493,41 +493,13 @@
         "url": "https://www.tvmaze.com/episodes/3796396/survivor-51x12-my-time-is-up",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3796395",
-        "season": 51,
-        "code": "S51E11",
-        "name": "My Fangs Feel a Little Sharp Today",
-        "count": 1,
-        "date": "2026-12-02",
-        "time": "19:00",
-        "datetime": "2026-12-02T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3796395/survivor-51x11-my-fangs-feel-a-little-sharp-today",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3796396",
-          "season": 51,
-          "code": "S51E12",
-          "name": "My Time Is Up",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "19:00",
-          "datetime": "2026-12-09T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796396/survivor-51x12-my-time-is-up",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3796397",
           "season": 51,
           "code": "S51E13",
-          "name": "Heavy Is the Head that Wears the Crown",
+          "name": "Heavy Is the Head That Wears the Crown",
           "count": 1,
           "date": "2026-12-16",
           "time": "19:00",
@@ -568,20 +540,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3789586",
-          "season": 51,
-          "code": "S51E10",
-          "name": "Sorting Hogs",
-          "count": 1,
-          "date": "2026-11-25",
-          "time": "19:00",
-          "datetime": "2026-11-25T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3789586/survivor-51x10-sorting-hogs",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3796395",
           "season": 51,
           "code": "S51E11",
@@ -592,6 +550,20 @@
           "datetime": "2026-12-02T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3796395/survivor-51x11-my-fangs-feel-a-little-sharp-today",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3796396",
+          "season": 51,
+          "code": "S51E12",
+          "name": "My Time Is Up",
+          "count": 1,
+          "date": "2026-12-09",
+          "time": "19:00",
+          "datetime": "2026-12-09T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3796396/survivor-51x12-my-time-is-up",
           "variant": null
         }
       ]
@@ -605,7 +577,7 @@
       "platform": "Paramount+",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "this_week",
+      "phase": "between_seasons",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
@@ -619,7 +591,8 @@
         "episode_count": 469
       },
       "variants": [],
-      "next": {
+      "next": null,
+      "last": {
         "kind": "episode",
         "id": "3796399",
         "season": 39,
@@ -633,51 +606,8 @@
         "url": "https://www.tvmaze.com/episodes/3796399/the-amazing-race-39x12-trust-yourself-trust-your-confidence",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3796398",
-        "season": 39,
-        "code": "S39E11",
-        "name": "Woman of My Word",
-        "count": 1,
-        "date": "2026-12-02",
-        "time": "20:30",
-        "datetime": "2026-12-02T20:30:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3796398/the-amazing-race-39x11-woman-of-my-word",
-        "variant": null
-      },
-      "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3796399",
-          "season": 39,
-          "code": "S39E12",
-          "name": "Trust Yourself, Trust Your Confidence",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "20:30",
-          "datetime": "2026-12-09T20:30:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796399/the-amazing-race-39x12-trust-yourself-trust-your-confidence",
-          "variant": null
-        }
-      ],
+      "upcoming": [],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3789587",
-          "season": 39,
-          "code": "S39E10",
-          "name": "We're Not Their Friends",
-          "count": 1,
-          "date": "2026-11-25",
-          "time": "20:30",
-          "datetime": "2026-11-25T20:30:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3789587/the-amazing-race-39x10-were-not-their-friends",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3796398",
@@ -690,6 +620,20 @@
           "datetime": "2026-12-02T20:30:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3796398/the-amazing-race-39x11-woman-of-my-word",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3796399",
+          "season": 39,
+          "code": "S39E12",
+          "name": "Trust Yourself, Trust Your Confidence",
+          "count": 1,
+          "date": "2026-12-09",
+          "time": "20:30",
+          "datetime": "2026-12-09T20:30:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3796399/the-amazing-race-39x12-trust-yourself-trust-your-confidence",
           "variant": null
         }
       ]
@@ -1275,17 +1219,17 @@
       },
       "variants": [
         {
-          "id": 87502,
-          "name": "Is It Cake? Halloween",
-          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
-          "status": "To Be Determined",
-          "source": "Netflix"
-        },
-        {
           "id": 80440,
           "name": "Is It Cake? Holiday",
           "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
           "status": "Running",
+          "source": "Netflix"
+        },
+        {
+          "id": 87502,
+          "name": "Is It Cake? Halloween",
+          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
+          "status": "To Be Determined",
           "source": "Netflix"
         },
         {
@@ -2317,21 +2261,22 @@
       "platform": "Hulu",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "this_week",
+      "phase": "between_seasons",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
         "id": 84836,
         "name": "Scrubs",
         "url": "https://www.tvmaze.com/shows/84836/scrubs",
-        "status": "Running",
+        "status": "To Be Determined",
         "source": "ABC",
         "premiered": "2026-02-25",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/643/1609354.jpg",
         "episode_count": 19
       },
       "variants": [],
-      "next": {
+      "next": null,
+      "last": {
         "kind": "episode",
         "id": "3694641",
         "season": 2,
@@ -2345,36 +2290,7 @@
         "url": "https://www.tvmaze.com/episodes/3694641/scrubs-2x10-my-wonderful-life",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3694640",
-        "season": 2,
-        "code": "S02E09",
-        "name": "My Worthless Peon",
-        "count": 1,
-        "date": "2026-12-02",
-        "time": "19:00",
-        "datetime": "2026-12-02T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3694640/scrubs-2x09-my-worthless-peon",
-        "variant": null
-      },
-      "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3694641",
-          "season": 2,
-          "code": "S02E10",
-          "name": "My Wonderful Life",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "19:00",
-          "datetime": "2026-12-09T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3694641/scrubs-2x10-my-wonderful-life",
-          "variant": null
-        }
-      ],
+      "upcoming": [],
       "recent": [
         {
           "kind": "episode",
@@ -2388,6 +2304,20 @@
           "datetime": "2026-12-02T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3694640/scrubs-2x09-my-worthless-peon",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3694641",
+          "season": 2,
+          "code": "S02E10",
+          "name": "My Wonderful Life",
+          "count": 1,
+          "date": "2026-12-09",
+          "time": "19:00",
+          "datetime": "2026-12-09T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3694641/scrubs-2x10-my-wonderful-life",
           "variant": null
         }
       ]
