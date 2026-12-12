@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T10:21:45Z",
-  "today": "2026-12-11",
+  "generated_at": "2026-12-12T10:19:39Z",
+  "today": "2026-12-12",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -94,13 +94,13 @@
         "id": "3837826",
         "season": 16,
         "code": "S16E14",
-        "name": "TBA",
+        "name": "The Princess and the Private Plane",
         "count": 1,
         "date": "2026-12-15",
         "time": "19:00",
         "datetime": "2026-12-15T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-tba",
+        "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-the-princess-and-the-private-plane",
         "variant": null
       },
       "last": {
@@ -123,13 +123,13 @@
           "id": "3837826",
           "season": 16,
           "code": "S16E14",
-          "name": "TBA",
+          "name": "The Princess and the Private Plane",
           "count": 1,
           "date": "2026-12-15",
           "time": "19:00",
           "datetime": "2026-12-15T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-tba",
+          "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-the-princess-and-the-private-plane",
           "variant": null
         },
         {
@@ -1739,22 +1739,7 @@
         "variant": null
       },
       "upcoming": [],
-      "recent": [
-        {
-          "kind": "episode",
-          "id": "3809415",
-          "season": 17,
-          "code": "S17E10",
-          "name": "The Final",
-          "count": 1,
-          "date": "2026-11-27",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3809415/the-great-british-bake-off-17x10-the-final",
-          "variant": null
-        }
-      ]
+      "recent": []
     },
     {
       "title": "Best Medicine",
