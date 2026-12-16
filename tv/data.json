@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T10:22:20Z",
-  "today": "2026-12-15",
+  "generated_at": "2026-12-16T10:17:56Z",
+  "today": "2026-12-16",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -91,6 +91,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3842400",
+        "season": 16,
+        "code": "S16E15",
+        "name": "TBA",
+        "count": 1,
+        "date": "2026-12-22",
+        "time": "19:00",
+        "datetime": "2026-12-22T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-tba",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3837826",
         "season": 16,
         "code": "S16E14",
@@ -103,35 +117,7 @@
         "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-the-princess-and-the-private-plane",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3824025",
-        "season": 16,
-        "code": "S16E13",
-        "name": "Good Vibes Only",
-        "count": 1,
-        "date": "2026-12-08",
-        "time": "19:00",
-        "datetime": "2026-12-08T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3824025/the-real-housewives-of-new-york-city-16x13-good-vibes-only",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3837826",
-          "season": 16,
-          "code": "S16E14",
-          "name": "The Princess and the Private Plane",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": "19:00",
-          "datetime": "2026-12-15T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-the-princess-and-the-private-plane",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3842400",
@@ -192,20 +178,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3804147",
-          "season": 16,
-          "code": "S16E12",
-          "name": "Echoes of the Past",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": "19:00",
-          "datetime": "2026-12-01T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3804147/the-real-housewives-of-new-york-city-16x12-echoes-of-the-past",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3824025",
           "season": 16,
           "code": "S16E13",
@@ -216,6 +188,20 @@
           "datetime": "2026-12-08T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3824025/the-real-housewives-of-new-york-city-16x13-good-vibes-only",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3837826",
+          "season": 16,
+          "code": "S16E14",
+          "name": "The Princess and the Private Plane",
+          "count": 1,
+          "date": "2026-12-15",
+          "time": "19:00",
+          "datetime": "2026-12-15T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-the-princess-and-the-private-plane",
           "variant": null
         }
       ]
@@ -1226,16 +1212,16 @@
           "source": "Netflix"
         },
         {
-          "id": 87502,
-          "name": "Is It Cake? Halloween",
-          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
+          "id": 89143,
+          "name": "Is It Cake? Valentines",
+          "url": "https://www.tvmaze.com/shows/89143/is-it-cake-valentines",
           "status": "To Be Determined",
           "source": "Netflix"
         },
         {
-          "id": 89143,
-          "name": "Is It Cake? Valentines",
-          "url": "https://www.tvmaze.com/shows/89143/is-it-cake-valentines",
+          "id": 87502,
+          "name": "Is It Cake? Halloween",
+          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
           "status": "To Be Determined",
           "source": "Netflix"
         }
@@ -1283,61 +1269,33 @@
       "variants": [],
       "next": {
         "kind": "episode",
-        "id": "3714464",
+        "id": "3714473",
         "season": 6,
-        "code": "S06E03",
-        "name": "The Hothouse Flower",
+        "code": "S06E05",
+        "name": "Forced Perspective",
+        "count": 1,
+        "date": "2026-12-22",
+        "time": null,
+        "datetime": null,
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3714473/only-murders-in-the-building-6x05-forced-perspective",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
+        "id": "3714468",
+        "season": 6,
+        "code": "S06E04",
+        "name": "Doubles",
         "count": 1,
         "date": "2026-12-15",
         "time": null,
         "datetime": null,
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3714464/only-murders-in-the-building-6x03-the-hothouse-flower",
-        "variant": null
-      },
-      "last": {
-        "kind": "episode",
-        "id": "3714463",
-        "season": 6,
-        "code": "S06E02",
-        "name": "The Girls with the Curls",
-        "count": 1,
-        "date": "2026-12-08",
-        "time": null,
-        "datetime": null,
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3714463/only-murders-in-the-building-6x02-the-girls-with-the-curls",
+        "url": "https://www.tvmaze.com/episodes/3714468/only-murders-in-the-building-6x04-doubles",
         "variant": null
       },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3714464",
-          "season": 6,
-          "code": "S06E03",
-          "name": "The Hothouse Flower",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3714464/only-murders-in-the-building-6x03-the-hothouse-flower",
-          "variant": null
-        },
-        {
-          "kind": "episode",
-          "id": "3714468",
-          "season": 6,
-          "code": "S06E04",
-          "name": "Doubles",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3714468/only-murders-in-the-building-6x04-doubles",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3714473",
@@ -1451,6 +1409,34 @@
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3714463/only-murders-in-the-building-6x02-the-girls-with-the-curls",
           "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3714464",
+          "season": 6,
+          "code": "S06E03",
+          "name": "The Hothouse Flower",
+          "count": 1,
+          "date": "2026-12-15",
+          "time": null,
+          "datetime": null,
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3714464/only-murders-in-the-building-6x03-the-hothouse-flower",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3714468",
+          "season": 6,
+          "code": "S06E04",
+          "name": "Doubles",
+          "count": 1,
+          "date": "2026-12-15",
+          "time": null,
+          "datetime": null,
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3714468/only-murders-in-the-building-6x04-doubles",
+          "variant": null
         }
       ]
     },
@@ -1552,7 +1538,7 @@
         "id": 92870,
         "name": "Wonka's The Golden Ticket",
         "url": "https://www.tvmaze.com/shows/92870/wonkas-the-golden-ticket",
-        "status": "To Be Determined",
+        "status": "Running",
         "source": "Netflix",
         "premiered": "2026-09-23",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/641/1604141.jpg",
@@ -1851,20 +1837,6 @@
         }
       ],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3802883",
-          "season": 2,
-          "code": "S02E09",
-          "name": "The Song Good-Bye",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": "19:00",
-          "datetime": "2026-12-01T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3802883/best-medicine-2x09-the-song-good-bye",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3814157",
@@ -2496,6 +2468,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3838320",
+        "season": 1,
+        "code": "S01E10",
+        "name": "Tequila for World Peace",
+        "count": 1,
+        "date": "2026-12-22",
+        "time": "21:00",
+        "datetime": "2026-12-22T21:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3838320/the-golden-life-1x10-tequila-for-world-peace",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3838319",
         "season": 1,
         "code": "S01E09",
@@ -2508,35 +2494,7 @@
         "url": "https://www.tvmaze.com/episodes/3838319/the-golden-life-1x09-grab-the-mic",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3796459",
-        "season": 1,
-        "code": "S01E08",
-        "name": "Can Your Mom Do That?",
-        "count": 1,
-        "date": "2026-12-08",
-        "time": "21:00",
-        "datetime": "2026-12-08T21:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-can-your-mom-do-that",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3838319",
-          "season": 1,
-          "code": "S01E09",
-          "name": "Grab the Mic",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": "21:00",
-          "datetime": "2026-12-15T21:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3838319/the-golden-life-1x09-grab-the-mic",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3838320",
@@ -2555,20 +2513,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3796458",
-          "season": 1,
-          "code": "S01E07",
-          "name": "Let's Blow This Sh*t Up!",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": "21:00",
-          "datetime": "2026-12-01T21:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796458/the-golden-life-1x07-lets-blow-this-sht-up",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3796459",
           "season": 1,
           "code": "S01E08",
@@ -2579,6 +2523,20 @@
           "datetime": "2026-12-08T21:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3796459/the-golden-life-1x08-can-your-mom-do-that",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3838319",
+          "season": 1,
+          "code": "S01E09",
+          "name": "Grab the Mic",
+          "count": 1,
+          "date": "2026-12-15",
+          "time": "21:00",
+          "datetime": "2026-12-15T21:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3838319/the-golden-life-1x09-grab-the-mic",
           "variant": null
         }
       ]
@@ -2622,22 +2580,7 @@
         "variant": null
       },
       "upcoming": [],
-      "recent": [
-        {
-          "kind": "episode",
-          "id": "3793146",
-          "season": 1,
-          "code": "S01E08",
-          "name": "You've Got a Good Life",
-          "count": 1,
-          "date": "2026-12-01",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3793146/phony-1x08-youve-got-a-good-life",
-          "variant": null
-        }
-      ]
+      "recent": []
     }
   ],
   "events_file": "events.json"
