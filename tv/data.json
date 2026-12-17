@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T10:17:56Z",
-  "today": "2026-12-16",
+  "generated_at": "2026-12-17T10:17:52Z",
+  "today": "2026-12-17",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -94,13 +94,13 @@
         "id": "3842400",
         "season": 16,
         "code": "S16E15",
-        "name": "TBA",
+        "name": "Alpaca Your Bags",
         "count": 1,
         "date": "2026-12-22",
         "time": "19:00",
         "datetime": "2026-12-22T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-tba",
+        "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-alpaca-your-bags",
         "variant": null
       },
       "last": {
@@ -123,13 +123,13 @@
           "id": "3842400",
           "season": 16,
           "code": "S16E15",
-          "name": "TBA",
+          "name": "Alpaca Your Bags",
           "count": 1,
           "date": "2026-12-22",
           "time": "19:00",
           "datetime": "2026-12-22T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-tba",
+          "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-alpaca-your-bags",
           "variant": null
         },
         {
@@ -231,6 +231,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3838302",
+        "season": 7,
+        "code": "S07E15",
+        "name": "Your Energy Is Tragic, Tragic",
+        "count": 1,
+        "date": "2026-12-23",
+        "time": "19:00",
+        "datetime": "2026-12-23T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3825326",
         "season": 7,
         "code": "S07E14",
@@ -243,35 +257,7 @@
         "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3821305",
-        "season": 7,
-        "code": "S07E13",
-        "name": "Hostess with the Roastest",
-        "count": 1,
-        "date": "2026-12-09",
-        "time": "19:00",
-        "datetime": "2026-12-09T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3821305/the-real-housewives-of-salt-lake-city-7x13-hostess-with-the-roastest",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3825326",
-          "season": 7,
-          "code": "S07E14",
-          "name": "Roast Redux",
-          "count": 1,
-          "date": "2026-12-16",
-          "time": "19:00",
-          "datetime": "2026-12-16T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3838302",
@@ -290,20 +276,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3814149",
-          "season": 7,
-          "code": "S07E12",
-          "name": "Lei Down the Law",
-          "count": 1,
-          "date": "2026-12-02",
-          "time": "19:00",
-          "datetime": "2026-12-02T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3814149/the-real-housewives-of-salt-lake-city-7x12-lei-down-the-law",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3821305",
           "season": 7,
           "code": "S07E13",
@@ -314,6 +286,20 @@
           "datetime": "2026-12-09T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3821305/the-real-housewives-of-salt-lake-city-7x13-hostess-with-the-roastest",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3825326",
+          "season": 7,
+          "code": "S07E14",
+          "name": "Roast Redux",
+          "count": 1,
+          "date": "2026-12-16",
+          "time": "19:00",
+          "datetime": "2026-12-16T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
           "variant": null
         }
       ]
@@ -437,7 +423,7 @@
       "platform": "Paramount+",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "this_week",
+      "phase": "upcoming",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
@@ -453,6 +439,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3822781",
+        "season": 52,
+        "code": "S52E01",
+        "name": "TBA",
+        "count": 1,
+        "date": "2027-02-24",
+        "time": "19:00",
+        "datetime": "2027-02-24T19:00:00-06:00",
+        "premiere": true,
+        "url": "https://www.tvmaze.com/episodes/3822781/survivor-52x01-tba",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3796397",
         "season": 51,
         "code": "S51E13",
@@ -465,35 +465,7 @@
         "url": "https://www.tvmaze.com/episodes/3796397/survivor-51x13-heavy-is-the-head-that-wears-the-crown",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3796396",
-        "season": 51,
-        "code": "S51E12",
-        "name": "My Time Is Up",
-        "count": 1,
-        "date": "2026-12-09",
-        "time": "19:00",
-        "datetime": "2026-12-09T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3796396/survivor-51x12-my-time-is-up",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3796397",
-          "season": 51,
-          "code": "S51E13",
-          "name": "Heavy Is the Head That Wears the Crown",
-          "count": 1,
-          "date": "2026-12-16",
-          "time": "19:00",
-          "datetime": "2026-12-16T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796397/survivor-51x13-heavy-is-the-head-that-wears-the-crown",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3822781",
@@ -526,20 +498,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3796395",
-          "season": 51,
-          "code": "S51E11",
-          "name": "My Fangs Feel a Little Sharp Today",
-          "count": 1,
-          "date": "2026-12-02",
-          "time": "19:00",
-          "datetime": "2026-12-02T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796395/survivor-51x11-my-fangs-feel-a-little-sharp-today",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3796396",
           "season": 51,
           "code": "S51E12",
@@ -550,6 +508,20 @@
           "datetime": "2026-12-09T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3796396/survivor-51x12-my-time-is-up",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3796397",
+          "season": 51,
+          "code": "S51E13",
+          "name": "Heavy Is the Head That Wears the Crown",
+          "count": 1,
+          "date": "2026-12-16",
+          "time": "19:00",
+          "datetime": "2026-12-16T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3796397/survivor-51x13-heavy-is-the-head-that-wears-the-crown",
           "variant": null
         }
       ]
@@ -594,20 +566,6 @@
       },
       "upcoming": [],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3796398",
-          "season": 39,
-          "code": "S39E11",
-          "name": "Woman of My Word",
-          "count": 1,
-          "date": "2026-12-02",
-          "time": "20:30",
-          "datetime": "2026-12-02T20:30:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796398/the-amazing-race-39x11-woman-of-my-word",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3796399",
@@ -2249,20 +2207,6 @@
       },
       "upcoming": [],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3694640",
-          "season": 2,
-          "code": "S02E09",
-          "name": "My Worthless Peon",
-          "count": 1,
-          "date": "2026-12-02",
-          "time": "19:00",
-          "datetime": "2026-12-02T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3694640/scrubs-2x09-my-worthless-peon",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3694641",
