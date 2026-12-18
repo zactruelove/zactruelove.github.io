@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T10:17:52Z",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-18T10:17:54Z",
+  "today": "2026-12-18",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -1756,13 +1756,13 @@
           "id": "3814159",
           "season": 2,
           "code": "S02E12",
-          "name": "TBA",
+          "name": "Homecoming or Going",
           "count": 1,
           "date": "2027-01-12",
           "time": "19:00",
           "datetime": "2027-01-12T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3814159/best-medicine-2x12-tba",
+          "url": "https://www.tvmaze.com/episodes/3814159/best-medicine-2x12-homecoming-or-going",
           "variant": null
         },
         {
@@ -1770,13 +1770,13 @@
           "id": "3814160",
           "season": 2,
           "code": "S02E13",
-          "name": "TBA",
+          "name": "Debt Becomes Her",
           "count": 1,
           "date": "2027-01-26",
           "time": "19:00",
           "datetime": "2027-01-26T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3814160/best-medicine-2x13-tba",
+          "url": "https://www.tvmaze.com/episodes/3814160/best-medicine-2x13-debt-becomes-her",
           "variant": null
         },
         {
@@ -1784,13 +1784,13 @@
           "id": "3814161",
           "season": 2,
           "code": "S02E14",
-          "name": "Season Finale",
+          "name": "Gone with the Port Wenn",
           "count": 1,
           "date": "2027-02-02",
           "time": "19:00",
           "datetime": "2027-02-02T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3814161/best-medicine-2x14-season-finale",
+          "url": "https://www.tvmaze.com/episodes/3814161/best-medicine-2x14-gone-with-the-port-wenn",
           "variant": null
         }
       ],
