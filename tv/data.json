@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:17:42Z",
-  "today": "2026-12-19",
+  "generated_at": "2026-12-20T10:18:00Z",
+  "today": "2026-12-20",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -226,7 +226,7 @@
         "source": "Bravo",
         "premiered": "2020-11-11",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/639/1598899.jpg",
-        "episode_count": 128
+        "episode_count": 129
       },
       "variants": [],
       "next": {
@@ -270,6 +270,20 @@
           "datetime": "2026-12-23T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3868805",
+          "season": 7,
+          "code": "S07E16",
+          "name": "Finale",
+          "count": 1,
+          "date": "2027-01-06",
+          "time": "19:00",
+          "datetime": "2027-01-06T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x16-finale",
           "variant": null
         }
       ],
