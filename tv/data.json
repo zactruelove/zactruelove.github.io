@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T10:19:15Z",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T10:17:49Z",
+  "today": "2026-12-24",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -201,7 +201,7 @@
       "platform": "Peacock",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "this_week",
+      "phase": "upcoming",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
@@ -217,6 +217,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3868805",
+        "season": 7,
+        "code": "S07E16",
+        "name": "A Prom to Remember",
+        "count": 1,
+        "date": "2027-01-06",
+        "time": "19:00",
+        "datetime": "2027-01-06T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x16-a-prom-to-remember",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3838302",
         "season": 7,
         "code": "S07E15",
@@ -229,35 +243,7 @@
         "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3825326",
-        "season": 7,
-        "code": "S07E14",
-        "name": "Roast Redux",
-        "count": 1,
-        "date": "2026-12-16",
-        "time": "19:00",
-        "datetime": "2026-12-16T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3838302",
-          "season": 7,
-          "code": "S07E15",
-          "name": "Your Energy Is Tragic, Tragic",
-          "count": 1,
-          "date": "2026-12-23",
-          "time": "19:00",
-          "datetime": "2026-12-23T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3868805",
@@ -276,20 +262,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3821305",
-          "season": 7,
-          "code": "S07E13",
-          "name": "Hostess with the Roastest",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "19:00",
-          "datetime": "2026-12-09T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3821305/the-real-housewives-of-salt-lake-city-7x13-hostess-with-the-roastest",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3825326",
           "season": 7,
           "code": "S07E14",
@@ -300,6 +272,20 @@
           "datetime": "2026-12-16T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3838302",
+          "season": 7,
+          "code": "S07E15",
+          "name": "Your Energy Is Tragic, Tragic",
+          "count": 1,
+          "date": "2026-12-23",
+          "time": "19:00",
+          "datetime": "2026-12-23T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
           "variant": null
         }
       ]
@@ -498,20 +484,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3796396",
-          "season": 51,
-          "code": "S51E12",
-          "name": "My Time Is Up",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "19:00",
-          "datetime": "2026-12-09T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796396/survivor-51x12-my-time-is-up",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3796397",
           "season": 51,
           "code": "S51E13",
@@ -565,22 +537,7 @@
         "variant": null
       },
       "upcoming": [],
-      "recent": [
-        {
-          "kind": "episode",
-          "id": "3796399",
-          "season": 39,
-          "code": "S39E12",
-          "name": "Trust Yourself, Trust Your Confidence",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "20:30",
-          "datetime": "2026-12-09T20:30:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796399/the-amazing-race-39x12-trust-yourself-trust-your-confidence",
-          "variant": null
-        }
-      ]
+      "recent": []
     },
     {
       "title": "It's Always Sunny in Philadelphia",
@@ -815,13 +772,13 @@
         "id": "3844131",
         "season": 19,
         "code": "S19E01",
-        "name": "TBA",
+        "name": "The Pit Stop - Everyone Is Watching",
         "count": 1,
         "date": "2027-01-08",
         "time": "19:00",
         "datetime": "2027-01-08T19:00:00-06:00",
         "premiere": true,
-        "url": "https://www.tvmaze.com/episodes/3844131/rupauls-drag-race-19x01-tba",
+        "url": "https://www.tvmaze.com/episodes/3844131/rupauls-drag-race-19x01-the-pit-stop-everyone-is-watching",
         "variant": null
       },
       "last": {
@@ -844,13 +801,13 @@
           "id": "3844131",
           "season": 19,
           "code": "S19E01",
-          "name": "TBA",
+          "name": "The Pit Stop - Everyone Is Watching",
           "count": 1,
           "date": "2027-01-08",
           "time": "19:00",
           "datetime": "2027-01-08T19:00:00-06:00",
           "premiere": true,
-          "url": "https://www.tvmaze.com/episodes/3844131/rupauls-drag-race-19x01-tba",
+          "url": "https://www.tvmaze.com/episodes/3844131/rupauls-drag-race-19x01-the-pit-stop-everyone-is-watching",
           "variant": null
         }
       ],
@@ -1685,13 +1642,13 @@
         "id": "3814158",
         "season": 2,
         "code": "S02E11",
-        "name": "Stop, Drop and Lobster Roll",
+        "name": "Stop, Drop & Lobster Roll",
         "count": 1,
         "date": "2027-01-05",
         "time": "19:00",
         "datetime": "2027-01-05T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3814158/best-medicine-2x11-stop-drop-and-lobster-roll",
+        "url": "https://www.tvmaze.com/episodes/3814158/best-medicine-2x11-stop-drop-lobster-roll",
         "variant": null
       },
       "last": {
@@ -1714,13 +1671,13 @@
           "id": "3814158",
           "season": 2,
           "code": "S02E11",
-          "name": "Stop, Drop and Lobster Roll",
+          "name": "Stop, Drop & Lobster Roll",
           "count": 1,
           "date": "2027-01-05",
           "time": "19:00",
           "datetime": "2027-01-05T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3814158/best-medicine-2x11-stop-drop-and-lobster-roll",
+          "url": "https://www.tvmaze.com/episodes/3814158/best-medicine-2x11-stop-drop-lobster-roll",
           "variant": null
         },
         {
@@ -2163,22 +2120,7 @@
         "variant": null
       },
       "upcoming": [],
-      "recent": [
-        {
-          "kind": "episode",
-          "id": "3694641",
-          "season": 2,
-          "code": "S02E10",
-          "name": "My Wonderful Life",
-          "count": 1,
-          "date": "2026-12-09",
-          "time": "19:00",
-          "datetime": "2026-12-09T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3694641/scrubs-2x10-my-wonderful-life",
-          "variant": null
-        }
-      ]
+      "recent": []
     },
     {
       "title": "Coven Academy",
