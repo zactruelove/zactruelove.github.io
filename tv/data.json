@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T10:17:40Z",
-  "today": "2026-12-26",
+  "generated_at": "2026-12-27T10:17:48Z",
+  "today": "2026-12-27",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -1120,17 +1120,17 @@
       },
       "variants": [
         {
-          "id": 87502,
-          "name": "Is It Cake? Halloween",
-          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
-          "status": "To Be Determined",
-          "source": "Netflix"
-        },
-        {
           "id": 80440,
           "name": "Is It Cake? Holiday",
           "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
           "status": "Running",
+          "source": "Netflix"
+        },
+        {
+          "id": 87502,
+          "name": "Is It Cake? Halloween",
+          "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
+          "status": "To Be Determined",
           "source": "Netflix"
         },
         {
