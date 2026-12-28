@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T10:17:48Z",
-  "today": "2026-12-27",
+  "generated_at": "2026-12-28T10:18:06Z",
+  "today": "2026-12-28",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -94,13 +94,13 @@
         "id": "3843194",
         "season": 16,
         "code": "S16E16",
-        "name": "TBA",
+        "name": "Bridge Over Troubled Friendships",
         "count": 1,
         "date": "2026-12-29",
         "time": "19:00",
         "datetime": "2026-12-29T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3843194/the-real-housewives-of-new-york-city-16x16-tba",
+        "url": "https://www.tvmaze.com/episodes/3843194/the-real-housewives-of-new-york-city-16x16-bridge-over-troubled-friendships",
         "variant": null
       },
       "last": {
@@ -123,13 +123,13 @@
           "id": "3843194",
           "season": 16,
           "code": "S16E16",
-          "name": "TBA",
+          "name": "Bridge Over Troubled Friendships",
           "count": 1,
           "date": "2026-12-29",
           "time": "19:00",
           "datetime": "2026-12-29T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3843194/the-real-housewives-of-new-york-city-16x16-tba",
+          "url": "https://www.tvmaze.com/episodes/3843194/the-real-housewives-of-new-york-city-16x16-bridge-over-troubled-friendships",
           "variant": null
         },
         {
@@ -1120,17 +1120,17 @@
       },
       "variants": [
         {
-          "id": 80440,
-          "name": "Is It Cake? Holiday",
-          "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
-          "status": "Running",
-          "source": "Netflix"
-        },
-        {
           "id": 87502,
           "name": "Is It Cake? Halloween",
           "url": "https://www.tvmaze.com/shows/87502/is-it-cake-halloween",
           "status": "To Be Determined",
+          "source": "Netflix"
+        },
+        {
+          "id": 80440,
+          "name": "Is It Cake? Holiday",
+          "url": "https://www.tvmaze.com/shows/80440/is-it-cake-holiday",
+          "status": "Running",
           "source": "Netflix"
         },
         {
