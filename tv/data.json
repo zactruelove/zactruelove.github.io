@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T10:18:02Z",
-  "today": "2026-12-29",
+  "generated_at": "2026-12-30T10:18:05Z",
+  "today": "2026-12-30",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -91,6 +91,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3843195",
+        "season": 16,
+        "code": "S16E17",
+        "name": "Reunion Part 1",
+        "count": 1,
+        "date": "2027-01-05",
+        "time": "19:00",
+        "datetime": "2027-01-05T19:00:00-06:00",
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3843195/the-real-housewives-of-new-york-city-16x17-reunion-part-1",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3843194",
         "season": 16,
         "code": "S16E16",
@@ -103,35 +117,7 @@
         "url": "https://www.tvmaze.com/episodes/3843194/the-real-housewives-of-new-york-city-16x16-bridge-over-troubled-friendships",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3842400",
-        "season": 16,
-        "code": "S16E15",
-        "name": "Alpaca Your Bags",
-        "count": 1,
-        "date": "2026-12-22",
-        "time": "19:00",
-        "datetime": "2026-12-22T19:00:00-06:00",
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-alpaca-your-bags",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3843194",
-          "season": 16,
-          "code": "S16E16",
-          "name": "Bridge Over Troubled Friendships",
-          "count": 1,
-          "date": "2026-12-29",
-          "time": "19:00",
-          "datetime": "2026-12-29T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3843194/the-real-housewives-of-new-york-city-16x16-bridge-over-troubled-friendships",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3843195",
@@ -164,20 +150,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3837826",
-          "season": 16,
-          "code": "S16E14",
-          "name": "The Princess and the Private Plane",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": "19:00",
-          "datetime": "2026-12-15T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3837826/the-real-housewives-of-new-york-city-16x14-the-princess-and-the-private-plane",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3842400",
           "season": 16,
           "code": "S16E15",
@@ -188,6 +160,20 @@
           "datetime": "2026-12-22T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3842400/the-real-housewives-of-new-york-city-16x15-alpaca-your-bags",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3843194",
+          "season": 16,
+          "code": "S16E16",
+          "name": "Bridge Over Troubled Friendships",
+          "count": 1,
+          "date": "2026-12-29",
+          "time": "19:00",
+          "datetime": "2026-12-29T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3843194/the-real-housewives-of-new-york-city-16x16-bridge-over-troubled-friendships",
           "variant": null
         }
       ]
@@ -201,7 +187,7 @@
       "platform": "Peacock",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "upcoming",
+      "phase": "this_week",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
@@ -1184,6 +1170,20 @@
       "variants": [],
       "next": {
         "kind": "episode",
+        "id": "3714485",
+        "season": 6,
+        "code": "S06E07",
+        "name": "The Country House",
+        "count": 1,
+        "date": "2027-01-05",
+        "time": null,
+        "datetime": null,
+        "premiere": false,
+        "url": "https://www.tvmaze.com/episodes/3714485/only-murders-in-the-building-6x07-the-country-house",
+        "variant": null
+      },
+      "last": {
+        "kind": "episode",
         "id": "3714480",
         "season": 6,
         "code": "S06E06",
@@ -1196,35 +1196,7 @@
         "url": "https://www.tvmaze.com/episodes/3714480/only-murders-in-the-building-6x06-london-bridges",
         "variant": null
       },
-      "last": {
-        "kind": "episode",
-        "id": "3714473",
-        "season": 6,
-        "code": "S06E05",
-        "name": "Forced Perspective",
-        "count": 1,
-        "date": "2026-12-22",
-        "time": null,
-        "datetime": null,
-        "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3714473/only-murders-in-the-building-6x05-forced-perspective",
-        "variant": null
-      },
       "upcoming": [
-        {
-          "kind": "episode",
-          "id": "3714480",
-          "season": 6,
-          "code": "S06E06",
-          "name": "London Bridges",
-          "count": 1,
-          "date": "2026-12-29",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3714480/only-murders-in-the-building-6x06-london-bridges",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3714485",
@@ -1285,34 +1257,6 @@
       "recent": [
         {
           "kind": "episode",
-          "id": "3714464",
-          "season": 6,
-          "code": "S06E03",
-          "name": "The Hothouse Flower",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3714464/only-murders-in-the-building-6x03-the-hothouse-flower",
-          "variant": null
-        },
-        {
-          "kind": "episode",
-          "id": "3714468",
-          "season": 6,
-          "code": "S06E04",
-          "name": "Doubles",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": null,
-          "datetime": null,
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3714468/only-murders-in-the-building-6x04-doubles",
-          "variant": null
-        },
-        {
-          "kind": "episode",
           "id": "3714473",
           "season": 6,
           "code": "S06E05",
@@ -1323,6 +1267,20 @@
           "datetime": null,
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3714473/only-murders-in-the-building-6x05-forced-perspective",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3714480",
+          "season": 6,
+          "code": "S06E06",
+          "name": "London Bridges",
+          "count": 1,
+          "date": "2026-12-29",
+          "time": null,
+          "datetime": null,
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3714480/only-murders-in-the-building-6x06-london-bridges",
           "variant": null
         }
       ]
@@ -2326,20 +2284,6 @@
       },
       "upcoming": [],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3838319",
-          "season": 1,
-          "code": "S01E09",
-          "name": "Grab the Mic",
-          "count": 1,
-          "date": "2026-12-15",
-          "time": "21:00",
-          "datetime": "2026-12-15T21:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3838319/the-golden-life-1x09-grab-the-mic",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3838320",
