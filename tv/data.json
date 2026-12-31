@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:18:05Z",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T10:18:22Z",
+  "today": "2026-12-31",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -86,7 +86,7 @@
         "source": "Bravo",
         "premiered": "2008-03-04",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/639/1598898.jpg",
-        "episode_count": 309
+        "episode_count": 310
       },
       "variants": [],
       "next": {
@@ -145,6 +145,20 @@
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3843196/the-real-housewives-of-new-york-city-16x18-reunion-part-2",
           "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3876590",
+          "season": 16,
+          "code": "S16E19",
+          "name": "Reunion Part 3",
+          "count": 1,
+          "date": "2027-01-19",
+          "time": "19:00",
+          "datetime": "2027-01-19T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3876590/the-real-housewives-of-new-york-city-16x19-reunion-part-3",
+          "variant": null
         }
       ],
       "recent": [
@@ -198,35 +212,35 @@
         "source": "Bravo",
         "premiered": "2020-11-11",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/639/1598899.jpg",
-        "episode_count": 129
+        "episode_count": 130
       },
       "variants": [],
       "next": {
         "kind": "episode",
         "id": "3868805",
         "season": 7,
-        "code": "S07E16",
+        "code": "S07E17",
         "name": "A Prom to Remember",
         "count": 1,
         "date": "2027-01-06",
         "time": "19:00",
         "datetime": "2027-01-06T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x16-a-prom-to-remember",
+        "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x17-a-prom-to-remember",
         "variant": null
       },
       "last": {
         "kind": "episode",
-        "id": "3838302",
+        "id": "3875722",
         "season": 7,
-        "code": "S07E15",
-        "name": "Your Energy Is Tragic, Tragic",
+        "code": "S07E16",
+        "name": "750",
         "count": 1,
-        "date": "2026-12-23",
+        "date": "2026-12-30",
         "time": "19:00",
-        "datetime": "2026-12-23T19:00:00-06:00",
+        "datetime": "2026-12-30T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
+        "url": "https://www.tvmaze.com/episodes/3875722/the-real-housewives-of-salt-lake-city-7x16-750",
         "variant": null
       },
       "upcoming": [
@@ -234,32 +248,18 @@
           "kind": "episode",
           "id": "3868805",
           "season": 7,
-          "code": "S07E16",
+          "code": "S07E17",
           "name": "A Prom to Remember",
           "count": 1,
           "date": "2027-01-06",
           "time": "19:00",
           "datetime": "2027-01-06T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x16-a-prom-to-remember",
+          "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x17-a-prom-to-remember",
           "variant": null
         }
       ],
       "recent": [
-        {
-          "kind": "episode",
-          "id": "3825326",
-          "season": 7,
-          "code": "S07E14",
-          "name": "Roast Redux",
-          "count": 1,
-          "date": "2026-12-16",
-          "time": "19:00",
-          "datetime": "2026-12-16T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3825326/the-real-housewives-of-salt-lake-city-7x14-roast-redux",
-          "variant": null
-        },
         {
           "kind": "episode",
           "id": "3838302",
@@ -273,6 +273,20 @@
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
           "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3875722",
+          "season": 7,
+          "code": "S07E16",
+          "name": "750",
+          "count": 1,
+          "date": "2026-12-30",
+          "time": "19:00",
+          "datetime": "2026-12-30T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3875722/the-real-housewives-of-salt-lake-city-7x16-750",
+          "variant": null
         }
       ]
     },
@@ -285,7 +299,7 @@
       "platform": "Peacock",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "upcoming",
+      "phase": "this_week",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
@@ -467,22 +481,7 @@
           "variant": null
         }
       ],
-      "recent": [
-        {
-          "kind": "episode",
-          "id": "3796397",
-          "season": 51,
-          "code": "S51E13",
-          "name": "Heavy Is the Head That Wears the Crown",
-          "count": 1,
-          "date": "2026-12-16",
-          "time": "19:00",
-          "datetime": "2026-12-16T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3796397/survivor-51x13-heavy-is-the-head-that-wears-the-crown",
-          "variant": null
-        }
-      ]
+      "recent": []
     },
     {
       "title": "The Amazing Race",
@@ -750,7 +749,7 @@
         "source": "MTV",
         "premiered": "2009-02-02",
         "image": "https://static.tvmaze.com/uploads/images/medium_portrait/655/1639904.jpg",
-        "episode_count": 255
+        "episode_count": 256
       },
       "variants": [],
       "next": {
@@ -794,6 +793,20 @@
           "datetime": "2027-01-08T19:00:00-06:00",
           "premiere": true,
           "url": "https://www.tvmaze.com/episodes/3844131/rupauls-drag-race-19x01-the-pit-stop-everyone-is-watching",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3875726",
+          "season": 19,
+          "code": "S19E02",
+          "name": "Talent-Paruza",
+          "count": 1,
+          "date": "2027-01-15",
+          "time": "19:00",
+          "datetime": "2027-01-15T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3875726/rupauls-drag-race-19x02-talent-paruza",
           "variant": null
         }
       ],
