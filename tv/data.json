@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:18:22Z",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T10:17:56Z",
+  "today": "2027-01-01",
   "timezone": "America/Chicago",
   "platforms": [
     "Hulu",
@@ -217,45 +217,59 @@
       "variants": [],
       "next": {
         "kind": "episode",
-        "id": "3868805",
+        "id": "3875722",
         "season": 7,
-        "code": "S07E17",
-        "name": "A Prom to Remember",
+        "code": "S07E16",
+        "name": "A Prom To Remember",
         "count": 1,
         "date": "2027-01-06",
         "time": "19:00",
         "datetime": "2027-01-06T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x17-a-prom-to-remember",
+        "url": "https://www.tvmaze.com/episodes/3875722/the-real-housewives-of-salt-lake-city-7x16-a-prom-to-remember",
         "variant": null
       },
       "last": {
         "kind": "episode",
-        "id": "3875722",
+        "id": "3838302",
         "season": 7,
-        "code": "S07E16",
-        "name": "750",
+        "code": "S07E15",
+        "name": "Your Energy Is Tragic, Tragic",
         "count": 1,
-        "date": "2026-12-30",
+        "date": "2026-12-23",
         "time": "19:00",
-        "datetime": "2026-12-30T19:00:00-06:00",
+        "datetime": "2026-12-23T19:00:00-06:00",
         "premiere": false,
-        "url": "https://www.tvmaze.com/episodes/3875722/the-real-housewives-of-salt-lake-city-7x16-750",
+        "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
         "variant": null
       },
       "upcoming": [
         {
           "kind": "episode",
-          "id": "3868805",
+          "id": "3875722",
           "season": 7,
-          "code": "S07E17",
-          "name": "A Prom to Remember",
+          "code": "S07E16",
+          "name": "A Prom To Remember",
           "count": 1,
           "date": "2027-01-06",
           "time": "19:00",
           "datetime": "2027-01-06T19:00:00-06:00",
           "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x17-a-prom-to-remember",
+          "url": "https://www.tvmaze.com/episodes/3875722/the-real-housewives-of-salt-lake-city-7x16-a-prom-to-remember",
+          "variant": null
+        },
+        {
+          "kind": "episode",
+          "id": "3868805",
+          "season": 7,
+          "code": "S07E17",
+          "name": "TBA",
+          "count": 1,
+          "date": "2027-01-13",
+          "time": "19:00",
+          "datetime": "2027-01-13T19:00:00-06:00",
+          "premiere": false,
+          "url": "https://www.tvmaze.com/episodes/3868805/the-real-housewives-of-salt-lake-city-7x17-tba",
           "variant": null
         }
       ],
@@ -272,20 +286,6 @@
           "datetime": "2026-12-23T19:00:00-06:00",
           "premiere": false,
           "url": "https://www.tvmaze.com/episodes/3838302/the-real-housewives-of-salt-lake-city-7x15-your-energy-is-tragic-tragic",
-          "variant": null
-        },
-        {
-          "kind": "episode",
-          "id": "3875722",
-          "season": 7,
-          "code": "S07E16",
-          "name": "750",
-          "count": 1,
-          "date": "2026-12-30",
-          "time": "19:00",
-          "datetime": "2026-12-30T19:00:00-06:00",
-          "premiere": false,
-          "url": "https://www.tvmaze.com/episodes/3875722/the-real-housewives-of-salt-lake-city-7x16-750",
           "variant": null
         }
       ]
@@ -738,7 +738,7 @@
       "platform": "Paramount+",
       "platform_source": "network",
       "on_our_platforms": true,
-      "phase": "upcoming",
+      "phase": "this_week",
       "matched_by": "id",
       "candidates": [],
       "tvmaze": {
